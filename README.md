@@ -1,36 +1,26 @@
-# UniClient Releases
+﻿# UniClient
 
-This repository is for UniClient downloads and release information. It contains packaged builds and release files, not the application source tree.
+UniClient is an open-source Minecraft launcher by **Logan / Lunar / QD5L**. It is based on the upstream OneLauncher project.
 
-## Download
+## Downloads
 
-Open the [Releases page](../../releases) and choose the asset for your operating system:
+- Windows 64-bit: `UniClient-Setup-2.16.0-x64.zip`
+- Installer: `UniClient_2.16.0_x64-setup.exe`
+- Source: `UniClient-2.16.0-source.zip`
 
-- **Windows:** `.exe` installer
-- **macOS:** `.dmg` installer; choose Apple silicon or Intel
-- **Linux:** `.AppImage`, `.deb`, `.rpm`, or `.flatpak`, when available
-- **Archives:** `.zip` or other packaged files, when listed in a release
+## Windows installation
 
-Download only from releases published by this repository. Read the release notes for version-specific installation steps and supported platforms.
+1. Download the setup ZIP.
+2. Extract it.
+3. Run `UniClient_2.16.0_x64-setup.exe`.
+4. Follow the installer prompts.
 
-## Requirements
+## License and attribution
 
-- A supported 64-bit Windows, macOS, or Linux system
-- A Microsoft account that owns Minecraft: Java Edition
-- An internet connection for sign-in and game downloads
+UniClient is distributed under **GPL-3.0-only**. The GPL license and attribution information are included with the installer and source archive. The upstream source is [Polyfrost/OneLauncher](https://github.com/Polyfrost/OneLauncher).
 
-UniClient is free to download. A Minecraft: Java Edition license is separate and is not included with the launcher.
+## Credits
 
-## Verify a download
-
-When a release provides checksums or signatures, compare them with the downloaded file before installing. If a file or release looks unexpected, don't run it; report it through the repository's issue tracker.
-
-## Source code and license
-
-The UniClient application is licensed under **GNU GPL-3.0-only**. This repository keeps release artifacts separate from the source tree; it does not make the application proprietary or remove the license's requirements.
-
-## Support
-
-For installation help or a bug report, open an issue in this repository. Include the release version, operating system, and steps to reproduce the problem. Remove passwords, account tokens, and other private information from logs before sharing them.
-
-Minecraft is a trademark of Mojang Synergies AB. UniClient is not affiliated with or endorsed by Mojang or Microsoft.
+- UniClient branding and release packaging: Logan / Lunar / QD5L
+- Upstream launcher source: Polyfrost and OneLauncher contributors
+- Minecraft is a trademark of Mojang Synergies AB. UniClient is not affiliated with or endorsed by Mojang or Microsoft.
