@@ -29,8 +29,6 @@ When a release provides checksums or signatures, compare them with the downloade
 
 The UniClient application is licensed under **GNU GPL-3.0-only**. This repository keeps release artifacts separate from the source tree; it does not make the application proprietary or remove the license's requirements.
 
-The upstream source repository is [Polyfrost/OneLauncher](https://github.com/Polyfrost/OneLauncher). Releases built from modified or different source should identify the exact corresponding source and include the notices required by the license.
-
 ## Support
 
 For installation help or a bug report, open an issue in this repository. Include the release version, operating system, and steps to reproduce the problem. Remove passwords, account tokens, and other private information from logs before sharing them.
